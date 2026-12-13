@@ -1,0 +1,27 @@
+# Penjaga kredensial - jangan pernah di-commit
+*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.csr
+.env
+.env.*
+*.env
+id_rsa*
+id_ed25519*
+google_compute_engine*
+*.credentials
+credentials*
+secrets*
+.boto
+.config/
+.ssh/
+
+# Sampah umum
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
